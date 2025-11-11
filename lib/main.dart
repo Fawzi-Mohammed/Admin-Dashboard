@@ -1,8 +1,15 @@
 import 'package:admin_dashboard/views/dashboard_view.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:device_preview/device_preview.dart';
 
 void main() {
-  runApp(const AdminDashBoard());
+  runApp(
+    DevicePreview(
+      enabled: !kReleaseMode,
+      builder: (context) => const AdminDashBoard(),
+    ),
+  );
 }
 
 class AdminDashBoard extends StatelessWidget {
@@ -11,8 +18,10 @@ class AdminDashBoard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      locale: DevicePreview.locale(context),
+      builder: DevicePreview.appBuilder,
       debugShowCheckedModeBanner: false,
-      home: DashboardView(),
+      home: const DashboardView(),
     );
   }
 }

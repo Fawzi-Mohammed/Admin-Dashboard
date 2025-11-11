@@ -15,7 +15,6 @@ class MyCardsAndTransctionHistorySection extends StatelessWidget {
           MyCardsSection(),
           Divider(height: 40, color: Color(0xFFF1F1F1)),
           TransactionHistory(),
-         // IncomeSection()
         ],
       ),
     );

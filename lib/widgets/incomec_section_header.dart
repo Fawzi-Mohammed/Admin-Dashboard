@@ -1,8 +1,8 @@
 import 'package:admin_dashboard/utils/app_styles.dart';
 import 'package:flutter/material.dart';
 
-class IncomecSectionHeader extends StatelessWidget {
-  const IncomecSectionHeader({super.key});
+class IncomeSectionHeader extends StatelessWidget {
+  const IncomeSectionHeader({super.key});
 
   @override
   Widget build(BuildContext context) {
