@@ -28,7 +28,7 @@ class MyCard extends StatelessWidget {
           children: [
             ListTile(
               contentPadding: EdgeInsets.only(right: 42, left: 31, top: 16),
-              title: Text('Name card'),
+              title: Text('Name card '),
               titleTextStyle: AppStyles.styleRegular16(
                 context,
               ).copyWith(color: Color(0xFFFFFFFF)),
@@ -59,7 +59,7 @@ class MyCard extends StatelessWidget {
                 ],
               ),
             ),
-            SizedBox(height: 54 - 28),
+            Flexible(child: SizedBox(height: 54 - 28)),
           ],
         ),
       ),

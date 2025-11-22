@@ -14,9 +14,17 @@ class UserInfoListTile extends StatelessWidget {
       child: Center(
         child: ListTile(
           leading: SvgPicture.asset(userInfoModel.image),
-          title: Text(userInfoModel.title),
+          title: FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: AlignmentDirectional.centerStart,
+            child: Text(userInfoModel.title),
+          ),
           titleTextStyle: AppStyles.styleSemiBold16(context),
-          subtitle: Text(userInfoModel.subtitle),
+          subtitle: FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: AlignmentDirectional.centerStart,
+            child: Text(userInfoModel.subtitle),
+          ),
           subtitleTextStyle: AppStyles.styleRegular12(context),
         ),
       ),

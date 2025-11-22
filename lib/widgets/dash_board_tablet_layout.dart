@@ -1,8 +1,5 @@
-import 'package:admin_dashboard/widgets/all_expanses_and_quick_invoice.dart';
 import 'package:admin_dashboard/widgets/custom_drawer.dart';
 import 'package:admin_dashboard/widgets/dash_board_mobile_layout.dart';
-import 'package:admin_dashboard/widgets/income_section.dart';
-import 'package:admin_dashboard/widgets/my_cards_and_transction_history_section.dart';
 import 'package:flutter/material.dart';
 
 class DashBoardTabletLayout extends StatelessWidget {

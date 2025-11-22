@@ -1,5 +1,4 @@
 import 'package:admin_dashboard/widgets/custom_background_container.dart';
-import 'package:admin_dashboard/widgets/income_section.dart';
 import 'package:admin_dashboard/widgets/my_cards_section.dart';
 import 'package:admin_dashboard/widgets/transaction_history.dart';
 import 'package:flutter/material.dart';

@@ -12,7 +12,11 @@ class InActiveDrawerItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: SvgPicture.asset(drawerItemModel.image),
-      title: Text(drawerItemModel.title),
+      title: FittedBox(
+        fit: BoxFit.scaleDown,
+        alignment: AlignmentDirectional.centerStart,
+        child: Text(drawerItemModel.title),
+      ),
       titleTextStyle: AppStyles.styleRegular14(context),
     );
   }
@@ -27,7 +31,11 @@ class ActiveDrawerItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: SvgPicture.asset(drawerItemModel.image),
-      title: Text(drawerItemModel.title),
+      title: FittedBox(
+        fit: BoxFit.scaleDown,
+        alignment: AlignmentDirectional.centerStart,
+        child: Text(drawerItemModel.title),
+      ),
       titleTextStyle: AppStyles.styleBold16(context),
       trailing: Container(
         width: 3.27,
