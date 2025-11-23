@@ -3,64 +3,83 @@ import 'package:admin_dashboard/utils/app_images.dart';
 import 'package:admin_dashboard/widgets/all_expensess_item.dart';
 import 'package:flutter/material.dart';
 
-class AllExpensesItemListView extends StatefulWidget {
-  const AllExpensesItemListView({super.key});
+class AllExpensesItemsListView extends StatefulWidget {
+  const AllExpensesItemsListView({super.key});
 
   @override
-  State<AllExpensesItemListView> createState() =>
-      _AllExpensesItemListViewState();
+  State<AllExpensesItemsListView> createState() =>
+      _AllExpensesItemsListViewState();
 }
 
-class _AllExpensesItemListViewState extends State<AllExpensesItemListView> {
+class _AllExpensesItemsListViewState extends State<AllExpensesItemsListView> {
   final items = [
-    AllExpensesItemModel(
+    const AllExpensesItemModel(
       image: Assets.projectsAdminDashboardAssetsImagesBalance,
       title: 'Balance',
       date: 'April 2022',
       price: r'$20,129',
     ),
-
-    AllExpensesItemModel(
+    const AllExpensesItemModel(
       image: Assets.projectsAdminDashboardAssetsImagesIncome,
       title: 'Income',
       date: 'April 2022',
       price: r'$20,129',
     ),
-
-    AllExpensesItemModel(
+    const AllExpensesItemModel(
       image: Assets.projectsAdminDashboardAssetsImagesExpenses,
       title: 'Expenses',
       date: 'April 2022',
       price: r'$20,129',
     ),
   ];
+
   int selectedIndex = 0;
   @override
   Widget build(BuildContext context) {
     return Row(
-      children: items.asMap().entries.map((e) {
-        int index = e.key;
-        var item = e.value;
-
-        return Expanded(
+      children: [
+        Expanded(
           child: GestureDetector(
             onTap: () {
-              if (selectedIndex != index) {
-                setState(() {
-                  selectedIndex = index;
-                });
-              }
+              updateIndex(0);
             },
-            child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: index == 1 ? 12 : 0),
-              child: AllExpensesItem(
-                itemModel: item,
-                isSelected: selectedIndex == index,
-              ),
+            child: AllExpensesItem(
+              isSelected: selectedIndex == 0,
+              itemModel: items[0],
             ),
           ),
-        );
-      }).toList(),
+        ),
+        const SizedBox(width: 8),
+        Expanded(
+          child: GestureDetector(
+            onTap: () {
+              updateIndex(1);
+            },
+            child: AllExpensesItem(
+              isSelected: selectedIndex == 1,
+              itemModel: items[1],
+            ),
+          ),
+        ),
+        const SizedBox(width: 8),
+        Expanded(
+          child: GestureDetector(
+            onTap: () {
+              updateIndex(2);
+            },
+            child: AllExpensesItem(
+              isSelected: selectedIndex == 2,
+              itemModel: items[2],
+            ),
+          ),
+        ),
+      ],
     );
+  }
+
+  void updateIndex(int index) {
+    setState(() {
+      selectedIndex = index;
+    });
   }
 }

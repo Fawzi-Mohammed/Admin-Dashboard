@@ -14,7 +14,7 @@ class AllExpenses extends StatelessWidget {
         children: [
           const AllExpensesHeader(),
           const SizedBox(height: 16),
-          AllExpensesItemListView(),
+          AllExpensesItemsListView(),
         ],
       ),
     );
