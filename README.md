@@ -1,16 +1,31 @@
-# admin_dashboard
+# Admin Dashboard
 
-A new Flutter project.
+A modern admin dashboard built with Flutter.
 
-## Getting Started
+## ✨ Key Features
 
-This project is a starting point for a Flutter application.
+- **Responsive Design:** Adapts to different screen sizes (mobile, tablet, desktop).
+- **Interactive Charts:** Visualizes data with beautiful and interactive charts.
+- **SVG Image Support:** Renders high-quality SVG images.
+- **Customizable Widgets:** A collection of well-designed and reusable widgets.
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Getting Started
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+To get a local copy up and running, follow these simple steps.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Prerequisites
+
+- [Flutter](https://flutter.dev/docs/get-started/install)
+
+## 📦 Dependencies
+
+- [cupertino_icons](https://pub.dev/packages/cupertino_icons)
+- [flutter_svg](https://pub.dev/packages/flutter_svg)
+- [expandable_page_view](https://pub.dev/packages/expandable_page_view)
+- [fl_chart](https://pub.dev/packages/fl_chart)
+- [device_preview](https://pub.dev/packages/device_preview)
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+
